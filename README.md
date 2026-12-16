@@ -47,3 +47,4 @@ Sou desenvolvedor com base em ciências exatas e estudos em Física na UFSJ. Pro
   <img align="center" alt="Spring" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg">
   <img align="center" alt="Jupyter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original-wordmark.svg">
 </div>
+<div align="center">  <img src="snake.svg" alt="Jogo da cobrinha"></div>
